@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T14:09:24+08:00",
+  "updated_at": "2026-12-25T01:55:07+08:00",
   "records": {
     "2026-08-12": {
       "date": "2026-08-12",
@@ -1143,8 +1143,8 @@
       "close": 41540.04,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-02": {
       "date": "2026-12-02",
@@ -1154,8 +1154,8 @@
       "close": 41252.01,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-03": {
       "date": "2026-12-03",
@@ -1165,8 +1165,8 @@
       "close": 42043.09,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-04": {
       "date": "2026-12-04",
@@ -1176,8 +1176,8 @@
       "close": 40963.46,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-07": {
       "date": "2026-12-07",
@@ -1187,8 +1187,8 @@
       "close": 38886.28,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-08": {
       "date": "2026-12-08",
@@ -1198,8 +1198,8 @@
       "close": 38976.81,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-09": {
       "date": "2026-12-09",
@@ -1209,8 +1209,8 @@
       "close": 38633.29,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-10": {
       "date": "2026-12-10",
@@ -1220,8 +1220,8 @@
       "close": 38880.12,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-11": {
       "date": "2026-12-11",
@@ -1231,8 +1231,8 @@
       "close": 36814.39,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-14": {
       "date": "2026-12-14",
@@ -1242,8 +1242,8 @@
       "close": 37028.17,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-15": {
       "date": "2026-12-15",
@@ -1253,8 +1253,8 @@
       "close": 36102.06,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-16": {
       "date": "2026-12-16",
@@ -1264,8 +1264,8 @@
       "close": 36866.52,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-17": {
       "date": "2026-12-17",
@@ -1275,8 +1275,8 @@
       "close": 38267.23,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-18": {
       "date": "2026-12-18",
@@ -1286,8 +1286,8 @@
       "close": 38437.38,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-21": {
       "date": "2026-12-21",
@@ -1297,8 +1297,8 @@
       "close": 39520.69,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-22": {
       "date": "2026-12-22",
@@ -1308,8 +1308,8 @@
       "close": 38667.49,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-23": {
       "date": "2026-12-23",
@@ -1319,8 +1319,8 @@
       "close": 37271.13,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     },
     "2026-12-24": {
       "date": "2026-12-24",
@@ -1330,8 +1330,8 @@
       "close": 38040.02,
       "verified": true,
       "source_type": "twse_official",
-      "source_endpoint": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "verified_at": "2026-12-24T14:09:24+08:00"
+      "source_endpoint": "https://wwwc.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "verified_at": "2026-12-25T01:55:07+08:00"
     }
   }
 }
